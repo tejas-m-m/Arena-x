@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.ArenaX" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/ax_accent</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSurface">@color/ax_surface</item>
+        <item name="colorOnSurface">@color/ax_text_primary</item>
+        <item name="android:windowBackground">@color/ax_canvas</item>
+        <item name="android:statusBarColor">@color/ax_surface</item>
+        <item name="android:navigationBarColor">@color/ax_surface</item>
+    </style>
+</resources>

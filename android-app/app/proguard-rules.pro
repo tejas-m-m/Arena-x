@@ -1,0 +1,2 @@
+-keepattributes Signature
+-keep class com.arenax.android.model.** { *; }

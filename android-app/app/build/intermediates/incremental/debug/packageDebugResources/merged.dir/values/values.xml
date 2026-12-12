@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ax_accent">#FF5514</color>
+    <color name="ax_border">#282E3A</color>
+    <color name="ax_canvas">#040507</color>
+    <color name="ax_danger">#F43F5E</color>
+    <color name="ax_elevated">#151921</color>
+    <color name="ax_info">#38BDF8</color>
+    <color name="ax_success">#22C55E</color>
+    <color name="ax_surface">#0D0F14</color>
+    <color name="ax_text_muted">#677082</color>
+    <color name="ax_text_primary">#F7F8FA</color>
+    <color name="ax_text_secondary">#9EA7B8</color>
+    <color name="ax_warning">#F59E0B</color>
+    <string name="app_name">ARENA X</string>
+    <style name="Theme.ArenaX" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/ax_accent</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSurface">@color/ax_surface</item>
+        <item name="colorOnSurface">@color/ax_text_primary</item>
+        <item name="android:windowBackground">@color/ax_canvas</item>
+        <item name="android:statusBarColor">@color/ax_surface</item>
+        <item name="android:navigationBarColor">@color/ax_surface</item>
+    </style>
+</resources>

@@ -1,0 +1,44 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="104" fill="#08090D"/>
+
+  <g fill="#F2F4F7">
+    <!-- Bold A -->
+    <path d="
+      M103 376
+      L211 112
+      H276
+      L384 376
+      H309
+      L243 198
+      L177 376
+      Z"/>
+
+    <!-- A crossbar -->
+    <path d="M165 285 H322 V337 H165 Z"/>
+
+    <!-- Bold X -->
+    <path d="
+      M282 211
+      L327 211
+      L404 376
+      H327
+      L250 211
+      Z"
+      opacity="0"/>
+
+    <path d="
+      M304 220
+      L359 220
+      L252 376
+      H190
+      Z"/>
+
+    <path d="
+      M190 220
+      H252
+      L359 376
+      H297
+      Z"/>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+#Wed Dec 09 18:47:04 IST 2026
+base.0=C\:\\Users\\Tejas\\Desktop\\ArenaX\\android-app\\app\\build\\intermediates\\dex\\release\\mergeDexRelease\\classes.dex
+renamed.0=classes.dex
+path.0=classes.dex

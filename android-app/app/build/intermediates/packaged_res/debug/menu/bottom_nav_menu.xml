@@ -1,0 +1,7 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_overview" android:icon="@android:drawable/ic_menu_today" android:title="Overview" />
+    <item android:id="@+id/nav_tournaments" android:icon="@android:drawable/ic_menu_agenda" android:title="Events" />
+    <item android:id="@+id/nav_live" android:icon="@android:drawable/ic_media_play" android:title="Live" />
+    <item android:id="@+id/nav_brackets" android:icon="@android:drawable/ic_menu_share" android:title="Brackets" />
+    <item android:id="@+id/nav_more" android:icon="@android:drawable/ic_menu_sort_by_size" android:title="More" />
+</menu>
